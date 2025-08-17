@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AfrikLink — Tableau de bord</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="firebase-config.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">AfrikLink</div>
+    <nav>
+      <a href="marketplace.html">Marketplace</a>
+      <button id="logout-btn" class="btn">Se déconnecter</button>
+    </nav>
+  </header>
+
+  <main class="container dashboard">
+    <aside class="sidebar">
+      <div class="profile card">
+        <h2>Profil vendeur</h2>
+        <form id="profile-form">
+          <label>Nom de la boutique</label>
+          <input id="shop-name" type="text" placeholder="Ex: Boutique Fatou" required />
+          <label>WhatsApp</label>
+          <input id="shop-whatsapp" type="tel" placeholder="+212600000000" required />
+          <button class="btn primary" type="submit">Enregistrer</button>
+        </form>
+      </div>
+      <div class="card">
+        <h2>Ajouter un produit</h2>
+        <form id="product-form">
+          <label>Titre</label>
+          <input id="p-title" required />
+          <label>Description</label>
+          <textarea id="p-desc" rows="3" required></textarea>
+          <label>Prix (MAD)</label>
+          <input id="p-price" type="number" min="0" step="1" required />
+          <label>Image (optionnelle)</label>
+          <input id="p-image" type="file" accept="image/*" />
+          <button class="btn primary" type="submit">Publier</button>
+        </form>
+      </div>
+    </aside>
+    <section class="content">
+      <h2>Mes produits</h2>
+      <div id="my-products" class="grid"></div>
+    </section>
+  </main>
+</body>
+</html>

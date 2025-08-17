@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AfrikLink — Accueil</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="firebase-config.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">AfrikLink</div>
+    <nav>
+      <a href="marketplace.html">Marketplace</a>
+      <a href="login.html" class="btn">Espace vendeur</a>
+    </nav>
+  </header>
+
+  <main class="container hero">
+    <div class="hero-left">
+      <h1>La marketplace qui relie la communauté subsaharienne aux clients marocains</h1>
+      <p>Vendez vos produits facilement et laissez WhatsApp faire le reste.</p>
+      <div class="actions">
+        <a class="btn primary" href="marketplace.html">Voir la marketplace</a>
+        <a class="btn" href="login.html">Je suis vendeur</a>
+      </div>
+      <div class="stats">
+        <div><strong id="stat-products">—</strong><span>Produits</span></div>
+        <div><strong id="stat-vendors">—</strong><span>Vendeurs</span></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="https://via.placeholder.com/520x340.png?text=AfrikLink+Marketplace" alt="Mockup" />
+    </div>
+  </main>
+
+  <section class="container">
+    <h2>Produits récents</h2>
+    <div id="recent-grid" class="grid"></div>
+  </section>
+
+  <footer class="footer">© AfrikLink — {year}</footer>
+  <script>
+    document.querySelector('.footer').innerHTML = '© AfrikLink — ' + new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AfrikLink — Connexion Vendeur</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="firebase-config.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">AfrikLink</div>
+    <nav>
+      <a href="marketplace.html">Marketplace</a>
+      <a href="index.html">Accueil</a>
+    </nav>
+  </header>
+
+  <main class="container auth-card">
+    <h1>Connexion / Inscription vendeur</h1>
+    <p>Entre ton numéro au format international (ex: +212600000000).</p>
+
+    <form id="phone-form" class="card">
+      <label>Numéro de téléphone</label>
+      <input id="phone-input" type="tel" placeholder="+212600000000" required />
+      <div id="recaptcha-container"></div>
+      <button type="submit" class="btn primary">Recevoir le code</button>
+    </form>
+
+    <form id="otp-form" class="card hidden">
+      <label>Code OTP</label>
+      <input id="otp-input" type="text" inputmode="numeric" placeholder="123456" required />
+      <button type="submit" class="btn primary">Valider</button>
+    </form>
+  </main>
+</body>
+</html>
